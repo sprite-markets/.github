@@ -11,7 +11,7 @@ Sprite lets you have real spoken conversations with two Christmas elves, Holly t
 reindeer keeper, in a cosy family room with a crackling fire and a twinkling tree. They play guessing games,
 ask what you think, give you a hint instead of the answer, and help you find things out.
 
-- 🌐 **Try it in your browser:** [app.sprite.markets](https://app.sprite.markets)
+- 🌐 **Try it in your browser:** [web.sprite.markets](https://web.sprite.markets)
 - 🥽 **Meta Quest:** coming to the Meta Horizon Store
 - 🎄 **Website:** [sprite.markets](https://sprite.markets)
 - ✉️ **Support:** [support@sprite.markets](mailto:support@sprite.markets)
