@@ -8,7 +8,7 @@
 **Talk out loud with Christmas elves.**
 
 Sprite lets you have real spoken conversations with two Christmas elves, Holly the toymaker and Pip the
-reindeer keeper, in a cosy family room with a crackling fire and a twinkling tree. They play guessing games,
+reindeer keeper, in a cosy room with a crackling fire and a twinkling tree. They play guessing games,
 ask what you think, give you a hint instead of the answer, and help you find things out.
 
 - 🌐 **Try it in your browser:** [app.sprite.markets](https://app.sprite.markets)
